@@ -1,0 +1,15 @@
+module.exports = {
+  TRANSACTION_SUCCESS: 'Transaction executed successfully',
+  TRANSACTION_PENDING: 'Transaction scheduled for future execution',
+  MALFORMED_INSTRUCTION: 'Malformed instruction: unable to parse keywords',
+  MISSING_REQUIRED_KEYWORD: 'Missing required keyword in instruction',
+  INVALID_KEYWORD_ORDER: 'Invalid keyword order in instruction',
+  INVALID_ACCOUNT_ID_FORMAT: 'Invalid account ID format',
+  ACCOUNT_NOT_FOUND: 'Account not found',
+  ACCOUNT_CURRENCY_MISMATCH: 'Account currency mismatch',
+  UNSUPPORTED_CURRENCY: 'Unsupported currency. Only NGN, USD, GBP, and GHS are supported',
+  INSUFFICIENT_FUNDS: 'Insufficient funds in debit account',
+  SAME_ACCOUNT: 'Debit and credit accounts cannot be the same',
+  INVALID_AMOUNT: 'Amount must be a positive integer',
+  INVALID_DATE: 'Invalid date format. Expected YYYY-MM-DD',
+};
